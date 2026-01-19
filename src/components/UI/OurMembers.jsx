@@ -1,7 +1,6 @@
 import React from "react";
 import "../../styles/our-member.css";
 import { Col } from "reactstrap";
-import { Link } from "react-router-dom";
 
 const OUR__MEMBERS = [
   {
