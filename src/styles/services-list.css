@@ -1,0 +1,115 @@
+/* ===========================
+   SERVICE SECTION STYLES
+   =========================== */
+
+.service__item {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(26, 26, 46, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.service__item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #d4af37, #f4c430);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service__item:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 16px 40px rgba(26, 26, 46, 0.12);
+  border-color: #e2e8f0;
+}
+
+.service__item:hover::before {
+  transform: scaleX(1);
+}
+
+/* ===== ICON ===== */
+.service__item span i {
+  font-size: 3rem;
+  color: #d4af37;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-block;
+}
+
+.service__item:hover span i {
+  color: #1a1a2e;
+  transform: scale(1.15) rotateY(360deg);
+}
+
+/* ===== HEADING ===== */
+.service__item h6 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  color: #1a1a2e;
+  transition: color 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+.service__item:hover h6 {
+  color: #d4af37;
+}
+
+/* ===== DESCRIPTION ===== */
+.service__item p {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin-top: 1rem;
+  line-height: 1.8;
+  transition: color 0.3s ease;
+}
+
+.service__item:hover p {
+  color: #475569;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media only screen and (max-width: 992px) {
+  .service__item {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .service__item h6 {
+    font-size: 1.2rem;
+  }
+
+  .service__item span i {
+    font-size: 2.5rem;
+  }
+
+  .service__item p {
+    font-size: 0.85rem;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .service__item {
+    padding: 1.2rem 0.8rem;
+  }
+
+  .service__item h6 {
+    font-size: 1rem;
+  }
+
+  .service__item span i {
+    font-size: 2rem;
+  }
+
+  .service__item p {
+    font-size: 0.8rem;
+  }
+}

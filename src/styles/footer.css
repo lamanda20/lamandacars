@@ -1,0 +1,219 @@
+.footer {
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  padding-top: 80px;
+  padding-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.5), transparent);
+}
+
+/* ===== LOGO ===== */
+.footer__logo i {
+  color: #d4af37;
+  font-weight: 400;
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 8px rgba(212, 175, 55, 0.3));
+}
+
+.footer__logo span {
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.footer__logo-content {
+  color: #cbd5e1;
+  margin-top: 20px;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* ===== QUICK LINKS ===== */
+.quick__link {
+  border: none !important;
+  background: transparent !important;
+}
+
+.quick__link a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 400;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  display: inline-block;
+  padding-left: 0;
+}
+
+.quick__link a::before {
+  content: '';
+  position: absolute;
+  left: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 2px;
+  background: #d4af37;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.quick__link a:hover {
+  color: #d4af37;
+  padding-left: 20px;
+}
+
+.quick__link a:hover::before {
+  width: 12px;
+}
+
+/* ===== SECTION TITLES ===== */
+.footer__link-title {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.footer__link-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(90deg, #d4af37, transparent);
+  border-radius: 2px;
+}
+
+/* ===== CONTACT / OFFICE INFO ===== */
+.office__info {
+  color: #cbd5e1;
+  font-weight: 400;
+  line-height: 2;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.office__info:hover {
+  color: #f1f5f9;
+}
+
+/* ===== NEWSLETTER BOX ===== */
+.newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  border: 2px solid rgba(212, 175, 55, 0.3);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.newsletter:focus-within {
+  border-color: #d4af37;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.2);
+}
+
+.newsletter input {
+  background: transparent;
+  color: #FFFFFF;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.newsletter input::placeholder {
+  color: #94a3b8;
+}
+
+.newsletter span {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #d4af37 0%, #f4c430 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.newsletter span:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(212, 175, 55, 0.4);
+}
+
+.newsletter span i {
+  color: #1a1a2e;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* ===== FOOTER BOTTOM ===== */
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+  padding-top: 20px;
+}
+
+.footer__bottom p {
+  color: #94a3b8;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.footer__bottom i {
+  color: #d4af37;
+}
+
+/* ===== RESPONSIVE ===== */
+@media only screen and (max-width: 768px) {
+  .footer {
+    padding-top: 60px;
+  }
+
+  .footer__logo-content {
+    font-size: 0.9rem;
+  }
+
+  .quick__link,
+  .office__info {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  .footer__link-title {
+    font-size: 1.1rem;
+    margin-top: 30px;
+  }
+
+  .footer__bottom p {
+    font-size: 0.8rem;
+  }
+
+  .newsletter {
+    padding: 10px 14px;
+  }
+
+  .newsletter span {
+    width: 36px;
+    height: 36px;
+  }
+}

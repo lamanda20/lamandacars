@@ -1,0 +1,191 @@
+/* ==============================================
+   🎨 LAMANDA CARS - PALETTE DE COULEURS
+   ============================================== */
+
+/*
+   Ce fichier contient toutes les couleurs utilisées
+   dans le design de Lamanda Cars.
+   Utilisez ces variables pour maintenir la cohérence.
+*/
+
+:root {
+  /* ========== COULEURS PRINCIPALES ========== */
+
+  /* Bleu Marine - Couleur principale de marque */
+  --color-primary: #1a1a2e;
+  --color-primary-rgb: 26, 26, 46;
+
+  /* Bleu Profond - Couleur secondaire */
+  --color-secondary: #0f3460;
+  --color-secondary-rgb: 15, 52, 96;
+
+  /* ========== COULEURS D'ACCENT ========== */
+
+  /* Or - Accent principal (luxe & premium) */
+  --color-accent-gold: #d4af37;
+  --color-accent-gold-rgb: 212, 175, 55;
+
+  /* Or Clair - Accent complémentaire */
+  --color-accent-gold-light: #f4c430;
+  --color-accent-gold-light-rgb: 244, 196, 48;
+
+  /* ========== COULEURS DE TEXTE ========== */
+
+  /* Texte Principal */
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #64748b;
+  --color-text-light: #94a3b8;
+  --color-text-lighter: #cbd5e1;
+  --color-text-white: #ffffff;
+
+  /* ========== COULEURS DE FOND ========== */
+
+  /* Fonds */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #fafbfc;
+  --color-bg-tertiary: #f8fafc;
+  --color-bg-dark: #1a1a2e;
+
+  /* ========== COULEURS DE BORDURE ========== */
+
+  /* Bordures */
+  --color-border-light: #f1f5f9;
+  --color-border-medium: #e2e8f0;
+  --color-border-dark: #cbd5e1;
+
+  /* ========== GRADIENTS ========== */
+
+  /* Gradient Principal (Bleu Marine) */
+  --gradient-primary: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+
+  /* Gradient Or */
+  --gradient-gold: linear-gradient(135deg, #d4af37 0%, #f4c430 100%);
+  --gradient-gold-reverse: linear-gradient(135deg, #f4c430 0%, #d4af37 100%);
+
+  /* Gradient Overlay (pour images) */
+  --gradient-overlay: linear-gradient(135deg, rgba(26, 26, 46, 0.7) 0%, rgba(15, 52, 96, 0.6) 100%);
+  --gradient-overlay-dark: linear-gradient(135deg, rgba(26, 26, 46, 0.85) 0%, rgba(15, 52, 96, 0.75) 100%);
+
+  /* ========== OMBRES (SHADOWS) ========== */
+
+  /* Ombres de boîte */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(26, 26, 46, 0.06);
+  --shadow-lg: 0 12px 32px rgba(26, 26, 46, 0.12);
+  --shadow-xl: 0 20px 40px rgba(26, 26, 46, 0.15);
+
+  /* Ombres avec couleur d'accent */
+  --shadow-gold: 0 8px 24px rgba(212, 175, 55, 0.4);
+  --shadow-gold-hover: 0 12px 32px rgba(212, 175, 55, 0.5);
+
+  /* Ombres de texte */
+  --text-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --text-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --text-shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+  /* ========== BORDER RADIUS ========== */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 50px;
+
+  /* ========== TRANSITIONS ========== */
+
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ========== ESPACEMENT ========== */
+
+  --spacing-xs: 0.5rem;   /* 8px */
+  --spacing-sm: 1rem;     /* 16px */
+  --spacing-md: 1.5rem;   /* 24px */
+  --spacing-lg: 2rem;     /* 32px */
+  --spacing-xl: 3rem;     /* 48px */
+  --spacing-2xl: 5rem;    /* 80px */
+}
+
+/* ==============================================
+   📚 GUIDE D'UTILISATION
+   ============================================== */
+
+/*
+EXEMPLES D'UTILISATION :
+
+1. Bouton principal :
+   background: var(--gradient-primary);
+   color: var(--color-text-white);
+   border-radius: var(--radius-md);
+   box-shadow: var(--shadow-md);
+   transition: var(--transition-normal);
+
+2. Bouton accent (Or) :
+   background: var(--gradient-gold);
+   color: var(--color-primary);
+   border-radius: var(--radius-md);
+   box-shadow: var(--shadow-gold);
+
+3. Carte :
+   background: var(--color-bg-primary);
+   border: 2px solid var(--color-border-medium);
+   border-radius: var(--radius-lg);
+   box-shadow: var(--shadow-md);
+
+4. Input focus :
+   border-color: var(--color-accent-gold);
+   box-shadow: 0 0 0 4px rgba(var(--color-accent-gold-rgb), 0.1);
+
+5. Texte secondaire :
+   color: var(--color-text-secondary);
+
+6. Overlay d'image :
+   background: var(--gradient-overlay);
+*/
+
+/* ==============================================
+   🎯 COMBINAISONS RECOMMANDÉES
+   ============================================== */
+
+/*
+PAIRES DE COULEURS QUI FONCTIONNENT BIEN :
+
+✅ Bleu Marine + Or
+   Primary: var(--color-primary)
+   Accent: var(--color-accent-gold)
+
+✅ Texte sur Fond Clair
+   Text: var(--color-text-primary)
+   Background: var(--color-bg-secondary)
+
+✅ Texte sur Fond Foncé
+   Text: var(--color-text-white)
+   Background: var(--gradient-primary)
+
+✅ Hover States
+   Normal: var(--color-text-secondary)
+   Hover: var(--color-accent-gold)
+
+✅ Bordures subtiles
+   Border: var(--color-border-medium)
+   Hover Border: var(--color-accent-gold)
+*/
+
+/* ==============================================
+   ⚠️ À ÉVITER
+   ============================================== */
+
+/*
+❌ Ne pas utiliser :
+   - Trop de couleurs différentes dans un même composant
+   - Des ombres trop prononcées partout
+   - Du texte gris sur fond gris
+   - Des animations trop rapides (< 0.2s)
+
+✅ À la place :
+   - Restez cohérent avec 2-3 couleurs par composant
+   - Utilisez des ombres progressivement (sm → md → lg)
+   - Assurez un bon contraste texte/fond
+   - Utilisez var(--transition-normal) par défaut
+*/
